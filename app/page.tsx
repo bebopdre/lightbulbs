@@ -1,10 +1,10 @@
-import Image from "next/image";
+import Lightbulbs from "./components/lightbulbs";
 
 export default function Home() {
   return (
     <div>
       <main>
-        Main
+        <Lightbulbs />
       </main>
     </div>
   );
