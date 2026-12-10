@@ -5,9 +5,9 @@ import "../styles/componentStyles/NavBar.scss"
 
 export default function NavBar() {
     return (
-        <header className="navbar">
+        <nav className="navbar">
             <Link href='/'>Home</Link>
             <Link href='/bulbProfiles'>Bulbs</Link>
-        </header>
+        </nav>
     )
 }
