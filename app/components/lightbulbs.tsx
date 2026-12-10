@@ -10,9 +10,15 @@ function Relight(setCount: React.Dispatch<React.SetStateAction<number>>, num: nu
         for (let j = i+1; j < 101; j+=(i+1)) {
             newBulbs[j-1] = !newBulbs[j-1]
         }
-        setCount(++count)
     }
     bulbSetter(newBulbs)
+
+    for (let i = 0; i < 100; i++) {
+        if (newBulbs[i]) {
+            count++
+        }
+    }
+    setCount(count)
 }
 
 
@@ -35,7 +41,7 @@ export default function Lightbulbs() {
 
     return (
         <section className="container">
-            <button className="lightbulbs__button" onClick={() => Relight(setRenderCount, 21, bulbs, setBulb)}>Relight</button>
+            <button className="lightbulbs__button" onClick={() => Relight(setRenderCount, 27, bulbs, setBulb)}>Relight</button>
             <div className="lightbulbs">
                 {
                     nums.map(num => (

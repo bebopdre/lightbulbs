@@ -1,26 +1,43 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+}
+
 .lightbulbs {
     display: flex;
-    width: 85%;
-    height: fit-content;
     flex-wrap: wrap;
-    flex-grow: 0;
 
-    gap: 5px;
+    width: 50%;
+
+    gap: 16px;
+
+    &__button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+        margin-bottom: 20px;
+
+        padding: 10px 20px 10px 20px;
+
+        border-radius: 25px;
+
+        background-color: rgba(255, 255, 255, 0.2);
+    }
 
     &__lightbulb {
         display: flex;
         justify-content: center;
         align-items: center;
-        margin: 10px;
         
+        aspect-ratio: 1 / 1;
         
-        height: 50px;
-        max-width: 50px;
-        
-
-        flex: 0 0 calc((100% - 32px) / 10);
         box-sizing: border-box;
-        
+        flex: 0 0 calc((100% - 144px) / 10);
 
         border: 1px solid white;
         border-radius: 50%;
