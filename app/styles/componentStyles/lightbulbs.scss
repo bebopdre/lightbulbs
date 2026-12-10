@@ -24,5 +24,11 @@
 
         border: 1px solid white;
         border-radius: 50%;
+
+        &--lit {
+            @extend .lightbulbs__lightbulb;
+            background-color: yellow;
+            color: black;
+        }
     }
 }
