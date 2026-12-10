@@ -3,11 +3,29 @@
 import { FindMetrics } from "../functions";
 import "../styles/pages/bulbProfiles.scss";
 
+const metrics = FindMetrics()
+
 export default function bulbProfiles() {
-    const metrics = FindMetrics()
 
     return (
-        <div className="bulb-profile">
+        <main className="profile">
+            <div className="profile__sort-buttons">
+                <button className="profile__sort-buttons--button">Value Up</button>
+                <button className="profile__sort-buttons--button">Value Down</button>
+                <button className="profile__sort-buttons--button">Number of Factors Up</button>
+                <button className="profile__sort-buttons--button">Number of Factors Down</button>
+                <button className="profile__sort-buttons--button">Number of Multiples Up</button>
+                <button className="profile__sort-buttons--button">Number of Multiples Down</button>
+                <button className="profile__sort-buttons--button">Number of Lit Bulbs Up</button>
+                <button className="profile__sort-buttons--button">Number of Lit Bulbs Down</button>
+            </div>
+            <div className="profile__filter-buttons">
+                <button className="profile__filter-buttons--button">Primes</button>
+                <button className="profile__filter-buttons--button">Composites</button>
+                <button className="profile__filter-buttons--button">Perfect Squares</button>
+                <button className="profile__filter-buttons--button">Binaries</button>
+            </div>
+            <div className="bulb-profile">
                 {
                     metrics.map((number) => (
                         <div key={number.index} className="bulb-profile__profile">
@@ -21,5 +39,7 @@ export default function bulbProfiles() {
                     ))
                 }
             </div>
+        </main>
+        
     )
 }
