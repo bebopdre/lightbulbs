@@ -5,6 +5,19 @@
     align-items: center;
 
     width: 100%;
+
+    &__bulbs {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+
+        width: 100%;
+
+        &--metrics {
+            height: fit-content;
+            width: 25%;
+        }
+    }
 }
 
 .lightbulbs {
@@ -19,6 +32,8 @@
         display: flex;
         justify-content: center;
         align-items: center;
+
+        margin-bottom: 20px;
 
         height: 100%;
 

@@ -3,6 +3,7 @@
 import "../styles/componentStyles/lightbulbs.scss";
 import { useState } from "react";
 import { FindMetrics } from "../functions";
+import LightbulbCard from "./lightbulbCard";
 
 const metrics = FindMetrics()
 
@@ -35,14 +36,19 @@ export default function Lightbulbs() {
                 </div>
                 <button className="lightbulbs__button" onClick={() => checkInput(Number(changingInput))}>Relight</button>
             </div>
-            <div className="lightbulbs">
-                {
-                    metrics[inputNum-1].bulbStates.map((bulb, index) => (
-                        <div key={index} className={bulb ? lit : unlit}>{index+1}</div>
-                    ))
-                }
+
+            <div className="container__bulbs">
+                <div className="lightbulbs">
+                    {
+                        metrics[inputNum-1].bulbStates.map((bulb, index) => (
+                            <div key={index} className={bulb ? lit : unlit}>{index+1}</div>
+                        ))
+                    }
+                </div>
+                <div className="container__bulbs--metrics">
+                    <LightbulbCard number={metrics[inputNum-1]}/>
+                </div>
             </div>
-            {metrics[inputNum-1].litCount}
 
         </section>
     )
