@@ -35,6 +35,8 @@ export default function bulbProfiles() {
                             <div className="bulb-profile__profile--factors">{number.factorList.map((factor, index) => <span className="bulb-profile__profile--factors--factor" key={index}>{factor}</span>)}</div>
                             <p className="bulb-profile__profile--metric">Total Multiples: {number.numMultiples}</p>
                             <div className="bulb-profile__profile--factors">{number.multipleList.map((multiple, index) => <span className="bulb-profile__profile--factors--factor" key={index}>{multiple}</span>)}</div>
+                            <p className="bulb-profile__profile--metric">Is Prime: {number.isPrime ? "Yes" : "No"}</p>
+                            <div>{number.primeFactors.join("•")}</div>
                         </div>
                     ))
                 }
