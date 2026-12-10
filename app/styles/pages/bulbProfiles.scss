@@ -1,3 +1,68 @@
+.profile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &__button-container {
+        display: flex;
+        justify-content: left;
+        align-items: center;
+        
+        width: 100%;
+
+        &--title {
+            border-right:1px solid rgba(255, 255, 255, 0.5);
+            margin: 10px 0 10px 0px;
+
+            width: 10%;
+
+            font-weight: bold;
+
+            padding: 10px 20px 10px 20px;
+        }
+    }
+
+    &__sort-buttons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        gap: 16px;
+
+        margin: 20px 0 20px 15px;
+       
+
+        &--button {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 10px;
+
+            padding: 10px 20px 10px 20px;
+
+            border-radius: 25px;
+
+            background-color: rgba(255, 255, 255, 0.2);
+
+            &:hover {
+                background-color: rgba(255, 255, 255, 0.5);
+                font-weight: bold;
+                color: rgb(55, 55, 55);
+            }
+        }
+    }
+
+    &__filter-buttons {
+        @extend .profile__sort-buttons;
+
+        &--button {
+            @extend .profile__sort-buttons--button;
+        }
+    }
+}
+
 .bulb-profile {
     display: flex;
     flex-wrap: wrap;
